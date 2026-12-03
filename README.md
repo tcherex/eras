@@ -14,7 +14,7 @@ beat.
 Cada era tem subida (rufar + ruído crescente) e um **drop** com flash de tela, tremor e confete. Na
 troca de era a paleta faz fade de 600 ms, com flash e chuva de confete.
 
-**GitHub Pages:** https://dunkelhai.github.io/eras/
+**GitHub Pages:** https://tcherex.github.io/eras/
 
 ## Controles
 
@@ -171,3 +171,18 @@ cursor do jogador.
 - Dificuldades (densidade/velocidade) e tabela de recordes local.
 - Mãos do público seguindo o refrão com animação mais rica, e silhueta da artista com poses por era.
 - Testes automatizados para `scoring.ts`, `patterns.ts` e o agendador do beatmap.
+
+## Licença
+
+Este jogo é aberto para estudar, jogar e modificar, **mas não para lucrar com ele**.
+
+| O quê | Licença | Pode | Não pode |
+|---|---|---|---|
+| **Código** (`src/`, configs) | [PolyForm Noncommercial 1.0.0](LICENSE.md) | estudar, modificar, usar em aula, em projetos pessoais e de pesquisa | vender, usar em produto ou serviço pago |
+| **Arte, som, música, personagens e textos** | [CC BY-NC-ND 4.0](LICENSE-ASSETS.txt) | compartilhar como está, com crédito | uso comercial, versões modificadas |
+| **Nome e logo Tchê-Rex** | Todos os direitos reservados | citar o estúdio | usar como marca sua |
+
+Até o commit `624761c` este projeto era distribuído sob a licença MIT; cópias obtidas até ali continuam valendo sob ela.
+
+Quer usar algo comercialmente? Fale com [@dunkelhai](https://github.com/dunkelhai).
+Contribuições seguem os [termos de contribuição](https://github.com/tcherex/.github/blob/main/CONTRIBUTING.md#termos-de-contribuição-importante).

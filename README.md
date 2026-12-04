@@ -14,7 +14,7 @@ beat.
 Cada era tem subida (rufar + ruído crescente) e um **drop** com flash de tela, tremor e confete. Na
 troca de era a paleta faz fade de 600 ms, com flash e chuva de confete.
 
-**GitHub Pages:** https://tcherex.github.io/eras/
+**GitHub Pages:** https://tcherex.com/eras/
 
 ## Controles
 
